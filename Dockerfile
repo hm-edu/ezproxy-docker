@@ -7,7 +7,7 @@ RUN apt-get update \
 COPY docker-run.sh /
 RUN chmod +x /docker-run.sh \
     && mkdir -p /usr/local/ezproxy/config \
-    && wget -O /usr/local/ezproxy/ezproxy https://help.oclc.org/@api/deki/files/9850/ezproxy-linux.bin \
+    && wget -O /usr/local/ezproxy/ezproxy https://help.oclc.org/@api/deki/files/21110/ezproxy-linux.bin?revision=1 \
     && chmod +x /usr/local/ezproxy/ezproxy
 RUN apt-get purge -y ca-certificates \
     && apt-get clean autoclean autoremove -y \
